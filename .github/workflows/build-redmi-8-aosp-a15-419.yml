@@ -15,8 +15,8 @@ env:
   KERNEL_SOURCE : "https://github.com/diudiuyc5200/0723.git"
   KERNEL_BRANCH : "ceshi"
 
-  CLANG_SOURCE : "https://github.com/kdrag0n/proton-clang.git"
-  CLANG_BRANCH : "master"
+  CLANG_SOURCE : "https://gitlab.com/LeCmnGend/proton-clang.git"
+  CLANG_BRANCH : "clang-16"
 
   GCC_GNU : false
   GCC_64_SOURCE : ""
