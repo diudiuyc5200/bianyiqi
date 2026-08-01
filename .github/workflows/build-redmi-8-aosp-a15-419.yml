@@ -120,8 +120,6 @@ jobs:
           # Only ${{ env.DEVICE_NAME }} use it.
           cd $GITHUB_WORKSPACE/device_kernel
 
-          sed -i 's/\(CONFIG_LOCALVERSION="[^"]*\)-ksu"/\1"/' ./arch/arm64/configs/vendor/xiaomi-sdm439.config
-
       - name: 🧰 Patch Kernel of Re:Kernel
         uses: ./.github/workflows/patch-rekernel
 
@@ -136,7 +134,7 @@ jobs:
           # Only ${{ env.DEVICE_NAME }} use it.
           cd $GITHUB_WORKSPACE/device_kernel
 
-          sed -i "s/'#define DEFINE_LSM(lsm)'/\"\\\\#define DEFINE_LSM(lsm)\"/g" security/selinux/Makefile
+      
 
       - name: 🚀 Build Process
         uses: ./.github/workflows/build-process
